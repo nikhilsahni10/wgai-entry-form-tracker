@@ -73027,3 +73027,4 @@ timestamp,status,changed,current_text
 2026-12-11 16:40:00 IST,failed,false,"Monitoring failed: Direct fetch failed and tracker fallback also failed: direct_error=Failed to fetch monitored text after 3 attempts: HTTPSConnectionPool(host='www.wgai.co.in', port=443): Max retries exceeded with url: /pages/membershi..."
 2026-12-11 16:45:00 IST,failed,false,"Monitoring failed: Direct fetch failed and tracker fallback also failed: direct_error=Failed to fetch monitored text after 3 attempts: HTTPSConnectionPool(host='www.wgai.co.in', port=443): Max retries exceeded with url: /pages/membershi..."
 2026-12-11 16:50:00 IST,failed,false,Monitoring failed: Direct fetch failed and tracker fallback also failed: direct_error=Failed to fetch monitored text after 3 attempts: 404 Client Error: Not Found for url: https://www.wgai.co.in/pages/membership-information.php; fallbac...
+2026-12-11 16:55:00 IST,unchanged,false,Entry Form for Amateur Players - Season 2027 (Leg 1-2)
